@@ -1,0 +1,123 @@
+body {
+    background: 
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url("images/bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;  
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 80px;             
+    display: flex;
+    align-items: center;       
+    justify-content: center;   
+    font-size: 28px;
+    font-weight: bold;
+    border-bottom: 3px solid white;
+}
+
+.navbar {
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li {
+    margin: 0 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+}
+
+.navbar ul li a:hover {
+    background-color: grey;
+}
+
+table{
+    width: 95%;              
+    margin: auto;
+    color:white;
+    border-collapse: collapse;
+    font-size: 18px;         
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 15px;           
+    text-align: center;
+}
+
+th{
+    background-color: #f2f2f2;
+}
+
+.button-container{
+    width: 95%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.button-container button{
+    padding: 10px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn-tambah{
+    background: linear-gradient(45deg, #04AA6D, #028a57);
+}
+.btn-tambah:hover{
+    background: linear-gradient(45deg, #028a57, #016c45);
+    transform: scale(1.05);
+}
+
+/* Edit (Blue) */
+.btn-edit{
+    background: linear-gradient(45deg, #008CBA, #005f7f);
+}
+.btn-edit:hover{
+    background: linear-gradient(45deg, #005f7f, #00465d);
+    transform: scale(1.05);
+}
+
+/* Padam (Red) */
+.btn-padam{
+    background: linear-gradient(45deg, #f44336, #c62828);
+}
+.btn-padam:hover{
+    background: linear-gradient(45deg, #c62828, #8e1b1b);
+    transform: scale(1.05);
+}
+
+.footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 2px solid white;
+}

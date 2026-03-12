@@ -1,0 +1,119 @@
+body {
+    background: 
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url("images/bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;  
+    background-attachment: fixed;
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 80px;             
+    display: flex;
+    align-items: center;       
+    justify-content: center;   
+    font-size: 28px;
+    font-weight: bold;
+    border-bottom: 3px solid white;
+}
+
+.navbar {
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 12px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li {
+    margin: 0 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+}
+
+.navbar ul li a:hover {
+    background-color: grey;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+}
+
+.card {
+    width: 380px;
+    height: 380px;
+    border: 3px solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-label{
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size:larger;
+    border-bottom: 2px solid black;
+    position:center;
+}
+
+.bottom-label{
+    border-top: 2px solid black;
+    border-bottom: none;
+    text-align: center;
+    height:30px;
+}
+
+.btn-vote {
+    height: 50px;
+    width: 100%;              
+    border-top: 2px solid black;
+    border-left: none;
+    border-right: none;
+    border-bottom: none;
+    background-color: grey;
+    cursor: pointer;
+    font-size: 18px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:white;
+    font-weight: bold;
+    box-sizing: border-box; 
+}
+
+.btn-vote {
+    border-top: 2px solid black;
+    border-bottom: none;
+}
+
+.middle {
+    flex: 1;
+    background: white;
+}
+
+.footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 2px solid white;
+}
